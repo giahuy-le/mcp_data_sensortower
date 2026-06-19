@@ -1,0 +1,3 @@
+display_name: VN Strategy PostgreSQL
+short_description: Read-only analytics knowledge for the VN Strategy PostgreSQL MCP.
+default_prompt: Use this knowledge when answering read-only analytics questions against the VN Strategy warehouse through MCP tools.

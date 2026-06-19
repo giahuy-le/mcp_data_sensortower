@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "vn-strategy-postgres": {
+      "command": "node",
+      "args": [
+        "c:/Users/giahuy.le_ctv/Desktop/Projects/MCP Server/dist/index.js"
+      ],
+      "env": {
+        "DATABASE_URL": "postgresql://postgres:postgres@172.30.138.255:5432/mydb",
+        "ALLOWED_SCHEMAS": "core,steam",
+        "QUERY_TIMEOUT_MS": "10000",
+        "MAX_ROWS": "200"
+      }
+    }
+  }
+}
